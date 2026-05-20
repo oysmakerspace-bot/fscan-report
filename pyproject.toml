@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fsize-crc"
+version = "0.1.0"
+description = "A simple CLI utility to scan a folder and list file sizes and CRCs"
+readme = "README.md"
+requires-python = ">=3.7"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+fsize-crc = "fsize_crc.cli:main"
+
+[tool.setuptools]
+packages = ["fsize_crc"]
